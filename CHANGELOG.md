@@ -3,6 +3,10 @@ osl-php CHANGELOG
 This file is used to list changes made in each version of the
 osl-php cookbook.
 
+7.11.0 (2026-12-17)
+-------------------
+- Install Remi from OSL's ftp2 mirror, with usi behind it
+
 7.10.0 (2026-10-21)
 -------------------
 - Turn off PCRE JIT and session upload progress
